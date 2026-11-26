@@ -2,7 +2,7 @@
 
 Controle financeiro pessoal simples: quanto você pode gastar hoje, para onde foi o dinheiro e quanto já guardou.
 
-Produção: https://troco-certo.vercel.app/
+Produção: https://trococerto.vercel.app/
 
 ## O que tem
 
@@ -46,7 +46,7 @@ legacy/              versão anterior (Node puro + SQLite), mantida para consult
 1. Crie um projeto em [supabase.com](https://supabase.com).
 2. Em **SQL Editor**, cole o conteúdo de `supabase/schema.sql` e clique em **Run**. Pode rodar de novo sem problema.
 3. Em **Project Settings → API**, copie a **Project URL** e a **anon public key** para `frontend/js/config.js`. A anon key é pública por natureza; quem protege os dados é o RLS. **Nunca** use a `service_role` key no front.
-4. Em **Authentication → URL Configuration**, coloque `https://troco-certo.vercel.app` como Site URL (para os links de confirmação e de nova senha).
+4. Em **Authentication → URL Configuration**, coloque `https://trococerto.vercel.app` como Site URL (para os links de confirmação e de nova senha).
 
 ## Rodar localmente
 
@@ -59,7 +59,7 @@ npm test        # testes das regras de negócio
 
 ## Deploy (Vercel)
 
-O `vercel.json` publica a pasta `frontend/` como site estático, com cabeçalhos de segurança (CSP, nosniff, frame-ancestors). Não há etapa de build.
+O projeto da Vercel está ligado a este repositório: cada push na `main` publica sozinho. O `vercel.json` publica a pasta `frontend/` como site estático, com cabeçalhos de segurança (CSP, nosniff, frame-ancestors). Não há etapa de build.
 
 ## Licença
 
