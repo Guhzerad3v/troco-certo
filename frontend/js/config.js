@@ -4,5 +4,6 @@
 //
 // Com os dois campos vazios, o app funciona em "modo local": os dados ficam só neste navegador.
 
-export const SUPABASE_URL = '';
-export const SUPABASE_ANON_KEY = '';
+export const SUPABASE_URL = 'https://xpadrbyvayrjkbwummtv.supabase.co';
+export const SUPABASE_ANON_KEY =
+  'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhwYWRyYnl2YXlyamtid3VtbXR2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2OTk4MjksImV4cCI6MjExMTI3NTgyOX0.uEXBQZH9_QmUbFWVF24zEOme3EKfN3pG6ITXtJfzrCA';
