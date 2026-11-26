@@ -1,0 +1,172 @@
+/* ==========================================================================
+   TROCO CERTO — tokens visuais
+   Cores, tipografia, espaçamentos, raios, sombras e movimento.
+   Tema claro por padrão; tema escuro via prefers-color-scheme.
+   ========================================================================== */
+
+:root {
+  color-scheme: light dark;
+
+  /* Tipografia ------------------------------------------------------------ */
+  --font: -apple-system, system-ui, "Segoe UI", Roboto, Inter, sans-serif;
+  --fs-display: 2.75rem;  /* 44 px — só o número em destaque (Livre pra gastar, valor da folha) */
+  --fs-34: 2.125rem;      /* títulos de tela */
+  --fs-28: 1.75rem;       /* valores de cartão */
+  --fs-22: 1.375rem;      /* títulos de seção grandes */
+  --fs-17: 1.0625rem;     /* corpo, linhas de lista */
+  --fs-15: 0.9375rem;     /* texto secundário */
+  --fs-13: 0.8125rem;     /* rótulos, legendas */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --lh-tight: 1.15;
+  --lh-body: 1.45;
+
+  /* Espaçamento (múltiplos de 4 px) -------------------------------------- */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-8: 32px;
+  --s-10: 40px;
+  --s-12: 48px;
+  --s-16: 64px;
+  --tap: 44px;            /* área mínima de toque */
+  --gutter: 16px;
+
+  /* Raios ----------------------------------------------------------------- */
+  --r-card: 20px;
+  --r-sheet: 28px;
+  --r-group: 16px;
+  --r-control: 12px;
+  --r-pill: 999px;
+
+  /* Cores — tema claro ---------------------------------------------------- */
+  --bg: #F5F5F7;
+  --surface: #FFFFFF;
+  --surface-2: #EDEDF0;
+  --surface-3: #E3E3E8;
+  --text: #1D1D1F;
+  --text-2: #6E6E73;
+  --icon-2: #8E8E93;
+  --separator: rgba(60, 60, 67, 0.16);
+  --overlay: rgba(0, 0, 0, 0.36);
+
+  --brand: #1F8A5B;          /* verde troco */
+  --brand-strong: #17704A;   /* texto/links em verde sobre claro */
+  --brand-soft: #E2F2E9;
+  --on-brand: #FFFFFF;
+
+  --positive: #17704A;
+  --positive-soft: #E2F2E9;
+  --warning: #9A5508;
+  --warning-soft: #FCEFD9;
+  --negative: #C4281C;
+  --negative-soft: #FDE7E5;
+  --info: #2457C5;
+  --info-soft: #E5ECFB;
+
+  --focus: #1F8A5B;
+
+  /* Gráficos */
+  --chart-income: #1F8A5B;
+  --chart-expense: #C8611F;
+  --chart-grid: rgba(60, 60, 67, 0.14);
+
+  /* Gradientes dos cartões (texto branco com contraste AA) --------------- */
+  --g-saldo: linear-gradient(140deg, #4A4A4E 0%, #1C1C1E 100%);
+  --g-livre: linear-gradient(140deg, #1C8054 0%, #0D5135 100%);
+  --g-orcamento: linear-gradient(140deg, #A35C0A 0%, #6B3904 100%);
+  --g-violeta: linear-gradient(140deg, #5B4BD6 0%, #33269A 100%);
+  --g-teal: linear-gradient(140deg, #0F6F80 0%, #08414B 100%);
+  --g-coral: linear-gradient(140deg, #B4432B 0%, #7A2716 100%);
+  --on-card: #FFFFFF;
+  --on-card-2: rgba(255, 255, 255, 0.78);
+
+  /* Cores das categorias (ícones) */
+  --cat-food: #B85400;
+  --cat-transport: #1F5FBF;
+  --cat-home: #6A4BC4;
+  --cat-bills: #4F5B6B;
+  --cat-health: #C02662;
+  --cat-edu: #7A3FB0;
+  --cat-fun: #C2410C;
+  --cat-sport: #0E7A6B;
+  --cat-savings: #17704A;
+  --cat-salary: #17704A;
+  --cat-freelance: #2457C5;
+  --cat-other: #6E6E73;
+
+  /* Sombras --------------------------------------------------------------- */
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.06), 0 10px 28px rgba(0, 0, 0, 0.10);
+  --shadow-stack: 0 -6px 18px rgba(0, 0, 0, 0.16);
+  --shadow-sheet: 0 -10px 48px rgba(0, 0, 0, 0.22);
+
+  /* Movimento ------------------------------------------------------------- */
+  --ease: cubic-bezier(0.32, 0.72, 0, 1);
+  --dur: 350ms;
+  --dur-fast: 180ms;
+
+  /* Layout ---------------------------------------------------------------- */
+  --content-max: 1080px;
+  --sidebar-w: 248px;
+  --tabbar-h: 64px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000000;
+    --surface: #1C1C1E;
+    --surface-2: #2C2C2E;
+    --surface-3: #3A3A3C;
+    --text: #F5F5F7;
+    --text-2: #A1A1A6;
+    --icon-2: #8E8E93;
+    --separator: rgba(84, 84, 88, 0.55);
+    --overlay: rgba(0, 0, 0, 0.6);
+
+    --brand: #2FB673;
+    --brand-strong: #4ACB8A;
+    --brand-soft: rgba(47, 182, 115, 0.16);
+    --on-brand: #04130B;
+
+    --positive: #4ACB8A;
+    --positive-soft: rgba(74, 203, 138, 0.16);
+    --warning: #F2B04C;
+    --warning-soft: rgba(242, 176, 76, 0.16);
+    --negative: #FF6B5E;
+    --negative-soft: rgba(255, 107, 94, 0.16);
+    --info: #7FA6FF;
+    --info-soft: rgba(127, 166, 255, 0.16);
+
+    --focus: #4ACB8A;
+
+    --chart-income: #3CC07E;
+    --chart-expense: #F08A4B;
+    --chart-grid: rgba(235, 235, 245, 0.14);
+
+    --g-saldo: linear-gradient(140deg, #3A3A3C 0%, #18181A 100%);
+
+    --cat-food: #FF9F43;
+    --cat-transport: #6EA2FF;
+    --cat-home: #A893FF;
+    --cat-bills: #A9B4C2;
+    --cat-health: #FF6F9E;
+    --cat-edu: #C59BFF;
+    --cat-fun: #FF8A4C;
+    --cat-sport: #3FD1BA;
+    --cat-savings: #4ACB8A;
+    --cat-salary: #4ACB8A;
+    --cat-freelance: #7FA6FF;
+    --cat-other: #A1A1A6;
+
+    --shadow-1: none;
+    --shadow-card: 0 0 0 1px rgba(255, 255, 255, 0.06);
+    --shadow-stack: 0 -6px 18px rgba(0, 0, 0, 0.6);
+    --shadow-sheet: 0 -10px 48px rgba(0, 0, 0, 0.7);
+  }
+}
